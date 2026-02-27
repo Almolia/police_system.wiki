@@ -23,7 +23,7 @@ As the project progressed through Checkpoints 1 and 2, several requirements were
 
 ### ⚖️ Evaluation of Technical Decisions
 
-#### ** Strengths
+#### Strengths
 
 * Full-Stack Vertical Ownership:** Assigning each developer a complete vertical slice (Database to UI) ensured that features like the "Finance Dashboard" or "Detective Board" were deeply integrated and consistent.
 * **Dynamic Role Management:** The decision to build an Admin Panel that can create, delete, or modify roles without code changes makes the system highly adaptable to different organizational structures.
